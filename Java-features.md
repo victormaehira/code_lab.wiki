@@ -1,9 +1,9 @@
 
-log
-iText
-POI (excel)
-Lambda
-Dates
-Regex
-Files
-Threads
+* log
+* iText
+* POI (excel)
+* Lambda
+* Dates
+* Regex
+* Files
+* Threads
