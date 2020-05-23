@@ -1,12 +1,12 @@
 
-Creating and Destroying Objects
-Methods Common to All Objects
-Classes and Interfaces
-Generics
-Enums and
-Annotations
-Methods
-General Programming
-Exceptions
-Concurrency
-Serialization
+1. Creating and Destroying Objects
+1. Methods Common to All Objects
+1. Classes and Interfaces
+1. Generics
+1. Enums and
+1. Annotations
+1. Methods
+1. General Programming
+1. Exceptions
+1. Concurrency
+1. Serialization
