@@ -1,3 +1,7 @@
 Welcome to the code_lab wiki!
 
-Testing...
+**Sorting algorithms**
+* Bubble Sort
+* Merge Sort
+* Heap Sort
+* Quick Sort
