@@ -4,3 +4,12 @@
 * Factory Method
 * Prototype
 * Singleton
+
+**Structural Patterns**
+* Adapter
+* Bridge
+* Composite
+* Decorator
+* Facade
+* Flyweight
+* Proxy
