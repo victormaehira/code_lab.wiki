@@ -5,3 +5,4 @@
 * Maven
 * Jenkins
 * Selenium
+* git
