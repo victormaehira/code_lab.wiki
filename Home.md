@@ -5,3 +5,13 @@ Welcome to the code_lab wiki!
 * Merge Sort
 * Heap Sort
 * Quick Sort
+
+**Data Structure**
+* Stack
+* Queue
+* List
+
+**Design Patterns**
+* Factory
+* Builder
+
