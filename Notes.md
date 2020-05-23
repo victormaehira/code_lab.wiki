@@ -15,3 +15,9 @@ Kotlin
 AWS Practioner Certification
 AWS Architect Certification
 Azure (get used to vocabulary)
+
+
+https://github.com/nayuki/Project-Euler-solutions
+Jenifer Dewalt (front)
+flashcards (ankiapp.com)
+
