@@ -11,3 +11,6 @@ Welcome to the code_lab wiki!
 * Queue
 * List
 
+**POO**
+* SOLID
+
