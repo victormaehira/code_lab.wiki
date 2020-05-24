@@ -6,3 +6,6 @@
 * Jenkins
 * Selenium
 * git
+* TDD
+* DDD
+* Hexagonal Architecture
