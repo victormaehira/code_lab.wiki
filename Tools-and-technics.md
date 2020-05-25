@@ -9,3 +9,4 @@
 * TDD
 * DDD
 * Hexagonal Architecture
+* NoSQL (https://nosql-database.org/)
