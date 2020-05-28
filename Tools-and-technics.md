@@ -9,5 +9,7 @@
 * DDD
 * Hexagonal Architecture
 * Quarkus
+* GraalVM
+* Jakarta EE
 * NoSQL (https://nosql-database.org/)
 * Kibana
