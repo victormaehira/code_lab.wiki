@@ -8,6 +8,8 @@ Welcome to the code_lab wiki!
 | Merge Sort | |
 | Quick Sort | |
 
+https://www.bigocheatsheet.com/
+
 **Clement list:**
 * DFS
 * BFS
