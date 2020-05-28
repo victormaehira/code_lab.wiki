@@ -1,5 +1,10 @@
 Welcome to the code_lab wiki!
 
+| Algorithm |  O  |
+| ------------------- | ------------------- |
+|  Selection Sort |   |
+|  Bubble Sort |   |
+
 **Clement list:**
 * DFS
 * BFS
