@@ -8,5 +8,6 @@
 * Selenium
 * DDD
 * Hexagonal Architecture
+* Quarkus
 * NoSQL (https://nosql-database.org/)
 * Kibana
