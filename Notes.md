@@ -1,6 +1,6 @@
 
 * 12 factors https://pt.wikipedia.org/wiki/Metodologia_Twelve-Factor_App
-* Euler Project (at least 50 first problems)
+* Euler Project
 * https://www.algoexpert.io/product
 * codewars
 * Strong knowledge of CS fundamentals including data structures, algorithm design and complexity analysis
