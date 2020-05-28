@@ -2,8 +2,11 @@ Welcome to the code_lab wiki!
 
 | Algorithm |  O  |
 | ------------------- | ------------------- |
-|  Selection Sort |   |
-|  Bubble Sort |   |
+| Selection Sort |   |
+| Bubble Sort |   |
+| Insertion Sort | |
+| Merge Sort | |
+| Quick Sort | |
 
 **Clement list:**
 * DFS
