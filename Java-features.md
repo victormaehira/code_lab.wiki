@@ -8,6 +8,7 @@
 * Files
 * Threads
 ***
+Interview Questions:
 * Java 8 (lambda, stream)
 * Completable Future (mônada)
 * thread pool
@@ -21,5 +22,9 @@
 * git (clone, checkout)
 * Big O notation. Heap. Doubly linked list must have a header?
 * best performance to iterate a map?
+***
+* Flood Fill algorithm
+* Tree (depth first search)
+* fibo, prime, palindrome, coin change, etc
 ***
 ver https://ankiweb.net/
