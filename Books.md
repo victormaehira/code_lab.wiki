@@ -14,3 +14,5 @@ Bibliography
 * Start up enxuta (eric ries)
 * Agile Software Development by Robert C. Martin.
 * DDD (eric evans)
+* Elements of Programming Interviews
+* Crack the code interview
