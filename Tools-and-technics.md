@@ -13,3 +13,5 @@
 * Jakarta EE
 * NoSQL (https://nosql-database.org/)
 * Kibana
+* Ansible
+* Grafana
