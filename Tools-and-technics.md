@@ -17,3 +17,5 @@
 * Grafana
 * Terraform
 * kubernetes
+* Lombok vs java 14
+* New Relic
