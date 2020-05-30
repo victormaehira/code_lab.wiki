@@ -15,7 +15,8 @@
 * Kibana
 * Ansible
 * Grafana
+* GraphQL
 * Terraform
 * kubernetes
-* Lombok vs java 14
+* Lombok (vai ficar ultrapassado) vs java 14
 * New Relic
