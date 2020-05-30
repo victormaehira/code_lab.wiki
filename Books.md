@@ -1,18 +1,16 @@
 Bibliography
 
 * Clean Code
+* Effective Java
 * Refactoring (Martin Fowler)
 * Pragmatic Programmer
+* DDD (eric evans)
 * Introduction to Algorithms (Thomas H. Cormen, Charles E. Leiserson, Ronald L. Rivest and Clifford Stein)
-* Effective Java
-* Gof
-* The Mythical Man-Month
+* Agile Software Development by Robert C. Martin.
+* Elements of Programming Interviews
+* Crack the code interview
 * Code Complete 1 e 2
 * CODE: the hidden language
 * Programming Perls
-* Fluent Python
-* Start up enxuta (eric ries)
-* Agile Software Development by Robert C. Martin.
-* DDD (eric evans)
-* Elements of Programming Interviews
-* Crack the code interview
+* Gof
+* The Mythical Man-Month
