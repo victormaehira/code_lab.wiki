@@ -15,3 +15,5 @@
 * Kibana
 * Ansible
 * Grafana
+* Terraform
+* kubernetes
