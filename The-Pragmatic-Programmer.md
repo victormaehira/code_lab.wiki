@@ -1,2 +1,3 @@
 
 Law of Demeter
+DRY
