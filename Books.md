@@ -14,3 +14,4 @@ Bibliography
 * Programming Perls
 * Gof
 * The Mythical Man-Month
+* Designing Data–Intensive Applications
