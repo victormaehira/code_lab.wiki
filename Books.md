@@ -15,3 +15,4 @@ Bibliography
 * Gof
 * The Mythical Man-Month
 * Designing Data–Intensive Applications
+* NoSQL Essencial: um Guia Conciso Para o Mundo Emergente da Persistência Poliglota
