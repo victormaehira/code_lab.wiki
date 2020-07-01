@@ -6,6 +6,7 @@ Bibliography
 * Pragmatic Programmer
 * DDD (eric evans)
 * Introduction to Algorithms (Thomas H. Cormen, Charles E. Leiserson, Ronald L. Rivest and Clifford Stein)
+* Patterns of Enterprise Application Architecture
 * Agile Software Development by Robert C. Martin.
 * Elements of Programming Interviews
 * Crack the code interview
