@@ -1,5 +1,6 @@
 Bibliography
 
+* Extreme Programming Explained: Embrace Change, 2nd Edition (The XP Series) 2nd Edition
 * Clean Code
 * Effective Java
 * Refactoring (Martin Fowler)
