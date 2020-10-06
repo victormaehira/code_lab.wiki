@@ -8,6 +8,6 @@
 * CS50 harvard
 * https://github.com/nayuki/Project-Euler-solutions
 * Jenifer Dewalt (front)
-* flashcards (ankiapp.com)
+* flashcards (ankiapp.com, https://ankiweb.net/)
 * https://www.educative.io/
 * NoSQL (https://nosql-database.org/)
