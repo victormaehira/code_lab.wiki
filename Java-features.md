@@ -27,4 +27,3 @@ Interview Questions:
 * Tree (depth first search)
 * fibo, prime, palindrome, coin change, etc
 ***
-ver https://ankiweb.net/
