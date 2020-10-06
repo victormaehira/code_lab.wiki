@@ -10,3 +10,4 @@
 * Jenifer Dewalt (front)
 * flashcards (ankiapp.com)
 * https://www.educative.io/
+* NoSQL (https://nosql-database.org/)
