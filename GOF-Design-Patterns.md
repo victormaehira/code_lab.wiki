@@ -23,6 +23,6 @@
 * Memento
 * Observer
 * State
-* Strategy
-* Template Method
+* __Strategy__
+* __Template Method__
 * Visitor
