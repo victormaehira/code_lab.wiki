@@ -29,4 +29,5 @@ https://www.bigocheatsheet.com/
 
 **POO**
 * SOLID
-
+* DRY
+* KISS
