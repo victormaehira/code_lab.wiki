@@ -1,33 +1,14 @@
 Welcome to the code_lab wiki!
 
-| Algorithm |  O  |
-| ------------------- | ------------------- |
-| Selection Sort |   |
-| Bubble Sort |   |
-| Insertion Sort | |
-| Merge Sort | |
-| Quick Sort | |
 
-https://www.bigocheatsheet.com/
+**Gayle List**
 
-**Clement list:**
-* DFS
-* BFS
-* Matching Parenthesis problem
-* Using Hash Tables
-* Variables/Pointers manipulation
-* reverse linked list (duplicates , removing duplicates)
-* sorting fundamentals (quicksort, mergesort,bubblesort techniques, runtime of a sort,time space complexity)
-* Recursion
-* custom data structures (object oriented programming)
-* Binary search
-
-**Data Structure**
-* Stack
-* Queue
-* List
-
-**POO**
-* SOLID
-* DRY
-* KISS
+|__Data Structures__|__Algorithms__|__Concepts__|
+| ------------------- | ------------------- |------------------- |
+|LinkedLists|Breadth-First Search|Bit Manipulation|
+|Trees, Tries, & Graphs|Depth-First Search|Memory(Stack vs. Heap)|
+|Stacks & Queues|Binary Search|Recursion|
+|Heaps|Merge Sort|Dynamic Programming|
+|Vectors/ArrayLists|Quick Sort|Big O Time & Space|
+|Hash Tables| | |
+ 
