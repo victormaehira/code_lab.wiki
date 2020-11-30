@@ -12,3 +12,4 @@
 * https://www.educative.io/
 * NoSQL (https://nosql-database.org/)
 * https://www.bigocheatsheet.com/
+* kotlin tutorial (https://play.kotlinlang.org/byExample/)
