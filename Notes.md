@@ -12,6 +12,7 @@
 * https://www.educative.io/
 * NoSQL (https://nosql-database.org/)
 * https://www.bigocheatsheet.com/
+* https://en.wikipedia.org/wiki/CAP_theorem
 
 *** 
 Tutorials
