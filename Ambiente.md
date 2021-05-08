@@ -18,3 +18,6 @@ _mysql> create database cryptoapi;_<br>
 TODO<br>
 Obs: new MySQL versions can throw this Exception:<br>
 _Caused by: java.sql.SQLException: Unable to load authentication plugin 'caching_sha2_password'._
+
+***
+docker run --name mongodb -p 27017:27017 -d mongo:4.2.3
