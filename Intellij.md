@@ -5,3 +5,9 @@ Alt+1<br>
 
 Inserir arquivo:<br>
 Alt+insert
+
+Metodo main:<br>
+psvm
+
+Run:<br>
+Alt+shift+f10
