@@ -14,3 +14,5 @@ Alt+shift+f10
 
 System.out.println():<br>
 sout
+
+Menu help->Key map reference (PDF)
