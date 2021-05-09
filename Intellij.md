@@ -11,3 +11,6 @@ psvm
 
 Run:<br>
 Alt+shift+f10
+
+System.out.println():<br>
+sout
