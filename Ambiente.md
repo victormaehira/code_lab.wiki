@@ -21,3 +21,10 @@ _Caused by: java.sql.SQLException: Unable to load authentication plugin 'caching
 
 ***
 docker run --name mongodb -p 27017:27017 -d mongo:4.2.3
+
+***
+ReactJS
+
+Create reactJs app: npx create-react-app e-glicemia-frontend
+
+npm start
