@@ -26,5 +26,5 @@ F6
 Suggestions:<br>
 Alt+enter
 
-Seleção de várias linhas:
+Seleção coluna/linha:
 Alt+shift+insert
