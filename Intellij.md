@@ -27,4 +27,4 @@ Suggestions:<br>
 Alt+enter
 
 Seleção de várias linhas:
-Alt+shift+enter
+Alt+shift+insert
