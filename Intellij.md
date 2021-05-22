@@ -16,3 +16,7 @@ System.out.println():<br>
 sout
 
 Menu help->Key map reference (PDF)
+
+<hr>
+Move
+F6
