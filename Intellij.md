@@ -18,5 +18,5 @@ sout
 Menu help->Key map reference (PDF)
 
 <hr>
-Move
+Move:<br>
 F6
