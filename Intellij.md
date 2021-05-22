@@ -31,3 +31,6 @@ Alt+shift+insert
 
 Generate getters and setters:<br>
 Alt+insert
+
+Expandir a tela:<br>
+ctrl+shift+f12
