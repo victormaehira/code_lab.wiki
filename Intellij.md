@@ -26,5 +26,8 @@ F6
 Suggestions:<br>
 Alt+enter
 
-Seleção coluna/linha:
+Seleção coluna/linha:<br>
 Alt+shift+insert
+
+Generate getters and setters:<br>
+Alt+insert
