@@ -17,9 +17,14 @@ sout
 
 Menu help->Key map reference (PDF)
 
-<hr>
+
+***
+
 Move:<br>
-F6<br>
+F6
 
 Suggestions:<br>
 Alt+enter
+
+Seleção de várias linhas:
+Alt+shift+enter
