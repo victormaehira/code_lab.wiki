@@ -21,5 +21,6 @@ Menu help->Key map reference (PDF)
 Move:<br>
 F6
 
+
 Suggestions:<br>
 Alt+enter
