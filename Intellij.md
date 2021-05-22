@@ -34,3 +34,6 @@ Alt+insert
 
 Expandir a tela:<br>
 ctrl+shift+f12
+
+Procura uma classe:<br>
+ctrl+n
