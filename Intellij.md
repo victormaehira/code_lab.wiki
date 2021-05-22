@@ -20,3 +20,6 @@ Menu help->Key map reference (PDF)
 <hr>
 Move:<br>
 F6
+
+Suggestions:<br>
+Alt+enter
