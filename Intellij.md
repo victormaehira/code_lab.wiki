@@ -19,8 +19,7 @@ Menu help->Key map reference (PDF)
 
 <hr>
 Move:<br>
-F6
-
+F6<br>
 
 Suggestions:<br>
 Alt+enter
