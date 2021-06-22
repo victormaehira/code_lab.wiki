@@ -1,6 +1,6 @@
 
 * 12 factors https://pt.wikipedia.org/wiki/Metodologia_Twelve-Factor_App
-* CAP Theorem
+* CAP Theorem https://en.wikipedia.org/wiki/CAP_theorem
 * Arquitetura Hexagonal (Clean Architecture)
 * Euler Project
 * https://www.algoexpert.io/product
@@ -14,7 +14,7 @@
 * https://www.educative.io/
 * NoSQL (https://nosql-database.org/)
 * https://www.bigocheatsheet.com/
-* https://en.wikipedia.org/wiki/CAP_theorem
+
 
 *** 
 Tutorials
