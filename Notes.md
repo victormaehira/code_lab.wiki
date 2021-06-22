@@ -1,5 +1,7 @@
 
 * 12 factors https://pt.wikipedia.org/wiki/Metodologia_Twelve-Factor_App
+* CAP Theorem
+* Arquitetura Hexagonal (Clean Architecture)
 * Euler Project
 * https://www.algoexpert.io/product
 * codewars
