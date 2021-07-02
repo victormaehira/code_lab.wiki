@@ -10,3 +10,5 @@ docker-compose ps
 
 docker-compose logs zookeeper | grep -i binding
 
+docker-compose logs kafka
+
