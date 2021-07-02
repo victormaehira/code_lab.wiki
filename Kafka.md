@@ -12,3 +12,5 @@ docker-compose logs zookeeper | grep -i binding
 
 docker-compose logs kafka
 
+docker-compose exec kakfa kafka-topics --create --topic new-primeiro-topic --partitions 1 --replication-factor 1 --if-not-exists --zookeeper zookeeper:2181
+
