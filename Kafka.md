@@ -18,5 +18,7 @@ docker-compose exec kafka kafka-topics --describe --topic meu-primeiro-topic --z
 
 docker-compose exec kafka bash -c "seq 100 | kafka-console-producer --request-required-acks 1 --broker-list localhost:29092 --topic meu-primeiro-topic && echo 'Produced 100 messages.'"
 
+docker-compose exec kafka kafka-console-consumer --bootstrap-server localhost:29092 --topic meu-primeiro-topic --from-beginning --max-messages 100
+
 
 
