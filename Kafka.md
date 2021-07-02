@@ -14,5 +14,7 @@ docker-compose logs kafka
 
 docker-compose exec kafka kafka-topics --create --topic meu-primeiro-topic --partitions 1 --replication-factor 1 --if-not-exists --zookeeper zookeeper:2181
 
+docker-compose exec kafka kafka-topics --describe --topic meu-primeiro-topic --zookeeper zookeeper:2181
+
 
 
