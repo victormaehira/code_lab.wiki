@@ -4,10 +4,6 @@ Exemplos (spring sample): https://github.com/eugenp/tutorials/tree/master/spring
 
 Exemplos (kafka docker): https://github.com/confluentinc/cp-docker-images/tree/5.3.3-post/examples/kafka-single-node
 
-git clone https://github.com/victormaehira/cp-docker-images
-
-cd cp-docker-images\examples\kafka-single-node
-
 docker-compose up -d
 
 docker-compose ps
