@@ -17,6 +17,7 @@ docker-compose exec kafka kafka-topics --create --topic meu-primeiro-topic --par
 docker-compose exec kafka kafka-topics --describe --topic meu-primeiro-topic --zookeeper zookeeper:2181
 
 <hr>
+<pre>
 $ bin/kafka-topics.sh --create --zookeeper localhost:2181 --replication-factor 1 --partitions 1 --topic baeldung
 $ bin/kafka-topics.sh --create --zookeeper localhost:2181 --replication-factor 1 --partitions 5 --topic partitioned
 $ bin/kafka-topics.sh --create --zookeeper localhost:2181 --replication-factor 1 --partitions 1 --topic filtered
@@ -35,6 +36,6 @@ docker-compose exec kafka kafka-topics --describe --topic greeting --zookeeper z
 docker-compose exec kafka bash -c "seq 100 | kafka-console-producer --request-required-acks 1 --broker-list localhost:29092 --topic meu-primeiro-topic && echo 'Produced 100 messages.'"
 
 docker-compose exec kafka kafka-console-consumer --bootstrap-server localhost:29092 --topic meu-primeiro-topic --from-beginning --max-messages 100
-
+</pre>
 
 
