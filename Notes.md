@@ -3,7 +3,9 @@
 * CAP Theorem https://en.wikipedia.org/wiki/CAP_theorem
 * Arquitetura Hexagonal (Clean Architecture)
 * Euler Project
+* https://algo.monster/
 * https://www.algoexpert.io/product
+* https://leetcode.com/
 * codewars
 * Strong knowledge of CS fundamentals including data structures, algorithm design and complexity analysis
 * Crack the code interview
