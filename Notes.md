@@ -1,7 +1,7 @@
 
 * 12 factors https://pt.wikipedia.org/wiki/Metodologia_Twelve-Factor_App
 * CAP Theorem https://en.wikipedia.org/wiki/CAP_theorem
-* Arquitetura Hexagonal (Clean Architecture)
+* Arquitetura Hexagonal (Clean Architecture) https://www.baeldung.com/spring-boot-clean-architecture
 * Euler Project
 * https://algo.monster/
 * https://www.algoexpert.io/product
