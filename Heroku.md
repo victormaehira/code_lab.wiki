@@ -6,7 +6,7 @@ https://financial-mgm-api.herokuapp.com/ | https://git.heroku.com/financial-mgm-
 
 heroku addons:create jawsdb
 
-Opcional:
+Opcional:<br>
 heroku addons:create jawsdb -a victor-eglicemia --version=5.7
 
 heroku config:get JAWSDB_URL
