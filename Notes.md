@@ -10,7 +10,6 @@
 * Strong knowledge of CS fundamentals including data structures, algorithm design and complexity analysis
 * Crack the code interview
 * CS50 harvard
-* https://github.com/nayuki/Project-Euler-solutions
 * Jenifer Dewalt (front)
 * flashcards (ankiapp.com, https://ankiweb.net/)
 * https://www.educative.io/
