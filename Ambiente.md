@@ -28,3 +28,7 @@ ReactJS
 Create reactJs app: npx create-react-app e-glicemia-frontend
 
 npm start
+
+***
+MYSQL no openshift<br>
+oc new-app -e MYSQL_DATABASE=vitalsigns -e MYSQL_ROOT_PASSWORD=root mysql:5.7
