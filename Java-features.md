@@ -27,3 +27,4 @@ Interview Questions:
 * Tree (depth first search)
 * fibo, prime, palindrome, coin change, etc
 ***
+https://medium.com/javarevisited/the-java-programmer-roadmap-f9db163ef2c2
