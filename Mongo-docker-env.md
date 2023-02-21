@@ -1,0 +1,1 @@
+docker run -p 27017:27017 -e MONGO_INITDB_ROOT_USERNAME=app_user_dev -e MONGO_INITDB_ROOT_PASSWORD=app_pass_dev -d mongo:3.7
